@@ -59,7 +59,7 @@ import SiteFooter from "../components/SiteFooter.astro";
             encourager l’observation et laisser place aux découvertes de chacun.
           </p>
 
-          <a class="button" href="#fonctionnement">
+          <a class="button" href="#demarche">
             En savoir plus
             <span aria-hidden="true">→</span>
           </a>
@@ -72,6 +72,36 @@ import SiteFooter from "../components/SiteFooter.astro";
         <span>Photo : Bulat Khamitov</span>
       </div>
 
+
+      <!-- NOTRE DÉMARCHE -->
+      <section class="mission" id="demarche" aria-labelledby="mission-title">
+        <div class="mission-intro">
+          <p class="eyebrow">Notre démarche</p>
+          <h2 id="mission-title">La rencontre avec le vivant commence là où nous sommes.</h2>
+          <p class="mission-lead">Le vivant est partout. Dans les interstices du bitume, sur les toits, au pied des immeubles, dans les cours et les jardins. Encore faut-il prendre le temps de le remarquer.</p>
+          <p>L’accès aux espaces naturels n’est pourtant pas une réalité pour tous les enfants. Les contraintes d’organisation, les moyens disponibles et les lieux d’accueil peuvent limiter les possibilités de sortie.</p>
+          <p>Né d’une expérience de terrain dans le milieu de l’animation, Labodiwo souhaite accompagner les professionnels dans ces différentes réalités, sans attendre que toutes les conditions soient réunies.</p>
+        </div>
+        <div class="mission-contexts">
+          <article>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 22 24 6l19 16M11 19v23h26V19M20 42V29h8v13"/><path d="M16 23h5m6 0h5"/></svg>
+            <h3>Quand sortir est difficile</h3>
+            <p>Permettre des expériences sensibles autour du vivant au sein même des structures.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42V19M24 28C9 28 7 19 7 12c12 0 17 6 17 16ZM24 20C24 10 31 5 41 5c0 11-7 15-17 15ZM5 42h38"/></svg>
+            <h3>Quand la nature semble peu présente</h3>
+            <p>Apprendre à remarquer le vivant dans les cours, les rues, les jardins et les espaces du quotidien.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 4-11 17h6L4 33h28l-9-12h6L18 4ZM18 33v10M34 14l-7 11h5l-7 10h19l-7-10h5L34 14ZM34 35v8"/></svg>
+            <h3>Quand sortir devient possible</h3>
+            <p>Préparer, enrichir et prolonger les expériences vécues dehors.</p>
+          </article>
+        </div>
+        <p class="mission-note">Ces outils ne remplacent pas les rencontres directes avec la nature : ils permettent de les préparer, de les prolonger et d’entretenir le lien avec le vivant au quotidien.</p>
+        <p class="mission-closing">Parce que la rencontre avec le vivant ne devrait pas être un privilège.</p>
+      </section>
 
       <!-- COMMENT ÇA FONCTIONNE -->
       <section class="approach" id="fonctionnement">
@@ -939,6 +969,21 @@ import SiteFooter from "../components/SiteFooter.astro";
         }
 
       }
+
+
+      .mission { padding: clamp(42px, 6vw, 78px) 5.5%; background: #e9ebdf; color: #33382d; text-align: center; }
+      .mission-intro { max-width: 760px; margin: 0 auto; }
+      .mission h2 { font-size: clamp(1.9rem, 3.2vw, 3rem); font-weight: 500; line-height: 1.15; margin: 10px 0 22px; color: #4f5f42; }
+      .mission-intro p:not(.eyebrow) { line-height: 1.65; margin: 12px 0; }
+      .mission-lead { font-size: 1.16rem; }
+      .mission-contexts { max-width: 1080px; margin: 36px auto 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+      .mission-contexts article { padding: 18px 12px; }
+      .mission-contexts svg { width: 46px; height: 46px; color: #657954; }
+      .mission-contexts h3 { font-size: 1.2rem; margin: 14px 0 10px; color: #4f5f42; }
+      .mission-contexts p { font-family: Arial, Helvetica, sans-serif; font-size: .92rem; line-height: 1.6; margin: 0; }
+      .mission-note { max-width: 730px; margin: 0 auto 20px; line-height: 1.6; }
+      .mission-closing { border-top: 1px solid #c5cbb9; max-width: 760px; margin: 0 auto; padding-top: 24px; font-size: 1.22rem; font-style: italic; color: #4f5f42; }
+      @media (max-width: 700px) { .mission { padding: 45px 24px; } .mission-contexts { grid-template-columns: 1fr; gap: 8px; max-width: 400px; margin: 24px auto; } .mission-contexts article { padding: 14px 8px; } }
 
     </style>
 
